@@ -13,6 +13,8 @@ For more information about text-to-speech using the OpenAI API, check out our [d
 
 ## How to run
 
+**Requirements:** Node.js 18.18 or later. Check with `node -v`. If needed, install a newer Node from [nodejs.org](https://nodejs.org) or use [nvm](https://github.com/nvm-sh/nvm) (e.g. `nvm install 20`).
+
 1. **Set up the OpenAI API:**
 
    - If you're new to the OpenAI API, [sign up for an account](https://platform.openai.com/signup).
